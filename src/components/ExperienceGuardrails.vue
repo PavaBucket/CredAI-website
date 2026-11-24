@@ -3,19 +3,19 @@ type GuardrailPosition = "top" | "top-right" | "bottom-right" | "bottom" | "bott
 
 withDefaults(defineProps<{
   segments: readonly { iconHref: string; label: string; position?: GuardrailPosition }[];
-  tone?: "bravia" | "credai";
+  tone?: "credai";
   centerTitle?: string;
   topPrinciples?: readonly string[];
   bottomPrinciples?: readonly string[];
   ariaLabel?: string;
   marketsLabel?: string;
 }>(), {
-  tone: "bravia",
+  tone: "credai",
   centerTitle: "Governança de ponta a ponta",
   topPrinciples: () => ["Segurança", "Rastreabilidade"],
   bottomPrinciples: () => ["Auditoria", "Observabilidade"],
   ariaLabel: "Mercados atendidos com uma base comum de governança",
-  marketsLabel: "Segmentos atendidos pela Bravia"
+  marketsLabel: "Operações atendidas pela CredAI"
 });
 </script>
 

@@ -320,7 +320,7 @@ const credaiPricingFeatureGroups = [
                 <span>Preciso trocar minha esteira atual?</span>
                 <svg aria-hidden="true"><use href="#icon-chevron"></use></svg>
               </summary>
-              <p>Não. O CredAI pode ser usado como camada de análise e backtesting para políticas, convivendo com a operação atual e com as esteiras da Bravia.</p>
+              <p>Não. O CredAI pode ser usado como camada de análise e backtesting para políticas, convivendo com a operação e as esteiras atuais.</p>
             </details>
             <details>
               <summary>

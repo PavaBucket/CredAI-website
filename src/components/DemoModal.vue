@@ -24,7 +24,7 @@ type LeadApiResponse = {
 const LEAD_FORM_OPTIONS: Record<ProductKey, LeadFormOptions> = {
   credai: {
     intro: "Preencha seus dados para conversar conosco.",
-    pageName: "Bravia CredAI",
+    pageName: "CredAI",
     challengePlaceholder: "Conte rapidamente onde sua análise de crédito precisa evoluir",
     consentLabel: "Concordo em ser contatado pela CredAI para uma conversa comercial sobre a plataforma.",
     segmentos: [
