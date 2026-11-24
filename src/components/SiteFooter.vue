@@ -34,7 +34,7 @@ defineEmits<{ "manage-cookies": [] }>();
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>Bravia Tech LTDA - CNPJ: 60.613.733/0001-23 © Copyright - Todos os direitos reservados.</span>
+      <span>CNVC LTDA - CNPJ: 67.265.085/0001-00 © Copyright - Todos os direitos reservados.</span>
       <button class="footer-cookie-button" type="button" @click="$emit('manage-cookies')">Gerenciar Cookies</button>
     </div>
   </footer>
