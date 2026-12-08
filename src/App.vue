@@ -28,7 +28,10 @@ function closeModal() {
 }
 
 function routeForLegacyHref(href: string) {
-  return href.startsWith("#") ? { path: route.path, hash: href } : null;
+  if (!href.startsWith("#")) return null;
+  // Âncoras do menu que não existem na página atual levam à home.
+  const onThisPage = Boolean(document.getElementById(decodeURIComponent(href.slice(1))));
+  return { path: onThisPage ? route.path : "/", hash: href };
 }
 
 function setupReveal() {

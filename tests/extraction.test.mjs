@@ -13,8 +13,8 @@ function filesIn(directory) {
 }
 const read = (path) => readFileSync(resolve(root, path), "utf8");
 
-test("a extração contém apenas a página da CredAI", () => {
-  assert.deepEqual(readdirSync(resolve(root, "src/pages")), ["CredaiPage.vue"]);
+test("a extração contém só as páginas da CredAI (home e piloto)", () => {
+  assert.deepEqual(readdirSync(resolve(root, "src/pages")).sort(), ["CredaiPage.vue", "PilotoPage.vue"]);
 });
 
 test("imports locais e recursos públicos estão contidos no projeto", () => {

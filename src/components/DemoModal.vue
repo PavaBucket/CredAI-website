@@ -48,6 +48,7 @@ const LEAD_FORM_OPTIONS: Record<ProductKey, LeadFormOptions> = {
       "Otimizar preço, risco e rentabilidade",
       "Comparar cenários antes de mudar política",
       "Governar apetite de risco e crescimento",
+      "Participar do programa piloto",
       "Outros"
     ]
   }
@@ -66,10 +67,11 @@ const initialContext = computed(() => props.context || "credai-demo");
 const productKey: ProductKey = "credai";
 const productName = computed(() => "CredAI");
 const productOptions = computed(() => LEAD_FORM_OPTIONS[productKey]);
-const modalTitle = "Veja o CredAI em ação";
+const isPilot = computed(() => initialContext.value === "credai-piloto");
+const modalTitle = computed(() => (isPilot.value ? "Inscreva sua operação no piloto" : "Veja o CredAI em ação"));
 const modalIntro = computed(() => productOptions.value.intro);
 const challengePrefill = computed(() => "");
-const submitLabel = "Quero ver na prática";
+const submitLabel = computed(() => (isPilot.value ? "Quero participar do piloto" : "Quero ver na prática"));
 
 function pageUriWithContext(context: string) {
   try {
